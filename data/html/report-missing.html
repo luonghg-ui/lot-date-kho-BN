@@ -50,8 +50,9 @@ body {
 
 .sidebar {
     width: var(--sidebar-w);
-    background: #0d0924;
-    border-right: 1px solid rgba(255, 255, 255, 0.06);
+    background: rgba(255, 255, 255, 0.92);
+    border-right: 1px solid rgba(124, 58, 237, 0.08);
+    backdrop-filter: blur(20px);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -62,27 +63,27 @@ body {
     z-index: 20;
 }
 .sidebar-brand {
-    width: 40px; height: 40px;
-    border-radius: 12px;
-    background: linear-gradient(135deg, #a855f7, #6366f1);
+    width: 42px; height: 42px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #7c3aed, #6366f1);
     display: flex; align-items: center; justify-content: center;
     color: #fff;
-    box-shadow: 0 6px 20px rgba(168, 85, 247, 0.4);
+    box-shadow: 0 6px 18px rgba(124, 58, 237, 0.35);
     margin-bottom: 24px;
 }
 .sidebar-brand svg { width: 20px; height: 20px; }
-.sidebar-nav { display: flex; flex-direction: column; gap: 4px; width: 100%; align-items: center; flex-grow: 1; }
+.sidebar-nav { display: flex; flex-direction: column; gap: 6px; width: 100%; align-items: center; flex-grow: 1; }
 .sidebar-item {
-    width: 52px; height: 52px;
+    width: 56px; height: 54px;
     border-radius: 14px;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
-    color: #64748b; text-decoration: none; gap: 4px;
+    color: var(--text-gray); text-decoration: none; gap: 4px;
     transition: var(--transition); border: 1px solid transparent;
 }
 .sidebar-item svg { width: 18px; height: 18px; }
-.sidebar-item span { font-size: 9px; font-weight: 600; }
-.sidebar-item:hover { color: #a78bfa; background: rgba(168, 85, 247, 0.1); }
-.sidebar-item.active { color: #fff; background: rgba(99, 102, 241, 0.2); border-color: rgba(99, 102, 241, 0.3); }
+.sidebar-item span { font-size: 9.5px; font-weight: 600; }
+.sidebar-item:hover { color: var(--purple); background: var(--purple-100); }
+.sidebar-item.active { color: var(--purple); background: var(--purple-100); border-color: rgba(124, 58, 237, 0.16); font-weight: 700; }
 .sidebar-footer { display: flex; flex-direction: column; align-items: center; gap: 4px; }
 .s-dot { width: 7px; height: 7px; border-radius: 50%; background: #10b981; box-shadow: 0 0 8px #10b981; }
 .s-label { font-size: 8px; font-weight: 700; color: #475569; text-transform: uppercase; letter-spacing: .06em; }
@@ -525,6 +526,9 @@ body {
                         <span id="headerDateLabel">Tháng 10/2026</span>
                         <i class='bx bx-chevron-down arrow-down'></i>
                     </div>
+                    <button class="hdr-btn-circle xmas-toggle-btn active" id="xmasToggleBtn" title="Bật/Tắt hiệu ứng Giáng Sinh">
+                        <i class='bx bx-gift'></i>
+                    </button>
                     <button class="hdr-btn-circle" title="Thông báo">
                         <i class='bx bx-bell'></i>
                         <span class="notif-dot"></span>
@@ -819,6 +823,7 @@ body {
 <script src="../assets/js/page-nav.js"></script>
 <script src="../../settings.js"></script>
 <script src="../assets/js/script-report-missing.js"></script>
+<script src="../assets/js/xmas.js"></script>
 <script>
 document.addEventListener('DOMContentLoaded', function() {
     try { if (typeof lucide !== 'undefined') lucide.createIcons(); } catch(e) {}

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" class="light">
 
 <head>
     <meta charset="UTF-8">
@@ -9,262 +9,298 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
-    <link rel="stylesheet" href="data/assets/css/style.css">
     <script src="settings.js"></script>
-    <script src="data/assets/js/theme.js"></script>
-    <!-- Replace sheetjs with xlsx-js-style for beautiful formatting -->
     <script src="https://cdn.jsdelivr.net/npm/xlsx-js-style@1.2.0/dist/xlsx.bundle.js"></script>
-    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAThSURBVHhe7ZYxUuQwEEU5HemehISLEOw9KM4xxTVmqkgICEgIvCVmPRiNrf4te6xW/d9VL9lFlsd63V93f+6Pg+DlLv8HwYUEIEcCkCMByJEA5EgAciQAORKAHAlAjgQgRwKQIwHIkQDkSAByJAA5EoAcCUCOBCBHApAjAciRAORIAHIkADkSgBwJQI4EIEcCkCMByJEA5EgAciQAORKAHAlAjgQgRwKQIwHIkQDkSAByJAA5EoCc9gI8fQ5wHd6v1zt4fP7Kn7hcK/aC91mxx1a0F+D+fXjNP8xSHT+Gx6v1OH8P+QMLtWIvdJ/Xp+u1exNAgLfh5Zh/mqX6Gl4e8vUoDtG+q3YvdJ/a529LAAEcI3NN1zx8DKf8YUZV7YXus2LCbEkIATz3gNPz2/V6AI9kl6rJaPC31P6OrYkhADw2azvHEzOTqtgLFa1qutyAIALgF6dh+Bz+zqwv4xDsV3lzGhWt5jfchjACoJ3jPxR8LM+Vr1NB0Somy60IIwB8eXIfime6zJTnHgD+hij5n4gjANo9qTyHAo/lhfJ0KzRpKibYDQkkgKNTPYcCduVy4XmNvT/+vD0IJQB+D3B8RKMrXw/l/0+FRQ44aVzT6/aEEgDvVnyMWl2JCIBlNhZh2LP2I5YAaBfBH9I6lK/h5QmQDokcSF5c3L0IJoDdsZdCRql5KClKLElS2ZGDxZf9nL0JJ4CV2ZcCutI8lO9nYFPHugdA4iLS7kw8AcyuHcvqJvtgxxhBDq8cOfZeqSyJWhBPAPBjpip/UHu0X9YjU6c4cey9IuZ/IqAAWEemKnaleaiTCQJNncLEQdYXBWpHSAHsw/tfhUw1Jfq1Fps6SxPHvGukKrxrS2IKAI3UUlfZB5pPD1OYmTWetUvytCaoAPYBnmshV82RPLMOmTqzwiHvOrNfEIIKAI7Vpc4yD3Muz5GpU7luVpwYhBXAPsRzzY1lcyTP5nFlJwPvOfeOUYgrANJZqa66y143OzXAqZMfJrJmab8IBBYA6chU2Viuyf8RoJvz6WFOm/z9ghFYAKy78gM111xNjCn29Ph9oICkxf3aE1oAu5vP9TNigQOZzX/H+qlwwPvlkRGN2AJAHTk9VPvvrTw2J8j0UM3IKMRNEIILgGTsZMxucSDmM36Es2WJnf+J8ALYHznV+UObfwvlsT1Fxv1MOYtxE4PwAiA5e+5sO7+xPLafs+1+bYkvANSRKdvtv7Pyf8ScJNB+QNwEoAMBgFGbDuTZmhSOPAamzunwafyNY7+GdCEAcjE7HY2uhfJ/xOpuQIAO8j/RhwBAR1rlzWNk6pQKjZvW9CEAdDErlT+PkXvAcvn3a0UnAqztyIo8XjN1XHHTlm4EQO4Bi1WVx/Y9YLGq9mtDPwKs6Ehv/o/UTp1e8j/RjwDV94D6PK67B9Tv14KOBKg9kIr8H6mZOh3lf6IrAaruAavy2H8PqI2bVvQlQMWBrM1j7z1g7X5705kA3nvABnnsmjor4qYRnQkgtkYCkCMByJEA5EgAciQAORKAHAlAjgQgRwKQIwHIkQDkSAByJAA5EoAcCUCOBCBHApAjAciRAORIAHIkADkSgBwJQI4EIEcCkCMByJEA5EgAciQAORKAHAlAjgQgRwKQIwHIkQDkSAByJAA5EoAcCUCOBCBHApDzD5d+UnG9FrasAAAAAElFTkSuQmCC">
-</head>
-
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAThSURBVHhe7ZYxUuQwEEU5HemehISLEOw9KM4xxTVmqkgICEgIvCVmPRiNrf4te6xW/d9VL9lFlsd63V93f+6Pg+DlLv8HwYUEIEcCkCMByJEA5EgAciQAORKAHAlAjgQgRwKQIwHIkQDkSAByJAA5EoAcCUCOBCBHApAjAciRAORIAHIkADkSgBwJQI4EIEcCkCMByJEA5EgAciQAORKAHAlAjgQgRwKQIwHIkQDkSAByJAA5EoCc9gI8fQ5wHd6v1zt4fP7Kn7hcK/aC91mxx1a0F+D+fXjNP8xSHT+Gx6v1OH8P+QMLtWIvdJ/Xp+u1exNAgLfh5Zh/mqX6Gl4e8vUoDtG+q3YvdJ/a529LAAEcI3NN1zx8DKf8YUZV7YXus2LCbEkIATz3gNPz2/V6AI9kl6rJaPC31P6OrYkhADw2azvHEzOTqtgLFa1qutyAIALgF6dh+Bz+zqwv4xDsV3lzGhWt5jfchjACoJ3jPxR8LM+Vr1NB0Somy60IIwB8eXIfime6zJTnHgD+hij5n4gjANo9qTyHAo/lhfJ0KzRpKibYDQkkgKNTPYcCduVy4XmNvT/+vD0IJQB+D3B8RKMrXw/l/0+FRQ44aVzT6/aEEgDvVnyMWl2JCIBlNhZh2LP2I5YAaBfBH9I6lK/h5QmQDokcSF5c3L0IJoDdsZdCRql5KClKLElS2ZGDxZf9nL0JJ4CV2ZcCutI8lO9nYFPHugdA4iLS7kw8AcyuHcvqJvtgxxhBDq8cOfZeqSyJWhBPAPBjpip/UHu0X9YjU6c4cey9IuZ/IqAAWEemKnaleaiTCQJNncLEQdYXBWpHSAHsw/tfhUw1Jfq1Fps6SxPHvGukKrxrS2IKAI3UUlfZB5pPD1OYmTWetUvytCaoAPYBnmshV82RPLMOmTqzwiHvOrNfEIIKAI7Vpc4yD3Muz5GpU7luVpwYhBXAPsRzzY1lcyTP5nFlJwPvOfeOUYgrANJZqa66y143OzXAqZMfJrJmab8IBBYA6chU2Viuyf8RoJvz6WFOm/z9ghFYAKy78gM111xNjCn29Ph9oICkxf3aE1oAu5vP9TNigQOZzX/H+qlwwPvlkRGN2AJAHTk9VPvvrTw2J8j0UM3IKMRNEIILgGTsZMxucSDmM36Es2WJnf+J8ALYHznV+UObfwvlsT1Fxv1MOYtxE4PwAiA5e+5sO7+xPLafs+1+bYkvANSRKdvtv7Pyf8ScJNB+QNwEoAMBgFGbDuTZmhSOPAamzunwafyNY7+GdCEAcjE7HY2uhfJ/xOpuQIAO8j/RhwBAR1rlzWNk6pQKjZvW9CEAdDErlT+PkXvAcvn3a0UnAqztyIo8XjN1XHHTlm4EQO4Bi1WVx/Y9YLGq9mtDPwKs6Ehv/o/UTp1e8j/RjwDV94D6PK67B9Tv14KOBKg9kIr8H6mZOh3lf6IrAaruAavy2H8PqI2bVvQlQMWBrM1j7z1g7X5705kA3nvABnnsmjor4qYRnQkgtkYCkCMByJEA5EgAciQAORKAHAlAjgQgRwKQIwHIkQDkSAByJAA5EoAcCUCOBCBHApAjAciRAORIAHIkADkSgBwJQI4EIEcCkCMByJEA5EgAciQAORKAHAlAjgQgRwKQIwHIkQDkSAByJAA5EoCc9gI8fQ5wHd6v1zt4fP7Kn7hcK/aC91mxx1a0F+D+fXjNP8xSHT+Gx6v1OH8P+QMLtWIvdJ/Xp+u1exNAgLfh5Zh/mqX6Gl4e8vUoDtG+q3YvdJ/a529LAAEcI3NN1zx8DKf8YUZV7YXus2LCbEkIATz3gNPz2/V6AI9kl6rJaPC31P6OrYkhADw2azvHEzOTqtgLFa1qutyAIALgF6dh+Bz+zqwv4xDsV3lzGhWt5jfchjACoJ3jPxR8LM+Vr1NB0Somy60IIwB8eXIfime6zJTnHgD+hij5n4gjANo9qTyHAo/lhfJ0KzRpKibYDQkkgKNTPYcCduVy4XmNvT/+vD0IJQB+D3B8RKMrXw/l/0+FRQ44aVzT6/aEEgDvVnyMWl2JCIBlNhZh2LP2I5YAaBfBH9I6lK/h5QmQDokcSF5c3L0IJoDdsZdCRql5KClKLElS2ZGDxZf9nL0JJ4CV2ZcCutI8lO9nYFPHugdA4iLS7kw8AcyuHcvqJvtgxxhBDq8cOfZeqSyJWhBPAPBjpip/UHu0X9YjU6c4cey9IuZ/IqAAWEemKnaleaiTCQJNncLEQdYXBWpHSAHsw/tfhUw1Jfq1Fps6SxPHvGukKrxrS2IKAI3UUlfZB5pPD1OYmTWetUvytCaoAPYBnmshV82RPLMOmTqzwiHvOrNfEIIKAI7Vpc4yD3Muz5GpU7luVpwYhBXAPsRzzY1lcyTP5nFlJwPvOfeOUYgrANJZqa66y143OzXAqZMfJrJmab8IBBYA6chU2Viuyf8RoJvz6WFOm/z9ghFYAKy78gM111xNjCn29Ph9oICkxf3aE1oAu5vP9TNigQOZzX/H+qlwwPvlkRGN2AJAHTk9VPvvrTw2J8j0UM3IKMRNEIILgGTsZMxucSDmM36Es2WJnf+J8ALYHznV+UObfwvlsT1Fxv1MOYtxE4PwAiA5e+5sO7+xPLafs+1+bYkvANSRKdvtv7Pyf8ScJNB+QNwEoAMBgFGbDuTZmhSOPAamzunwafyNY7+GdCEAcjE7HY2uhfJ/xOpuQIAO8j/RhwBAR1rlzWNk6pQKjZvW9CEAdDErlT+PkXvAcvn3a0UnAqztyIo8XjN1XHHTlm4EQO4Bi1WVx/Y9YLGq9mtDPwKs6Ehv/o/UTp1e8j/RjwDV94D6PK67B9Tv14KOBKg9kIr8H6mZOh3lf6IrAaruAavy2H8PqI2bVvQlQMWBrM1j7z1g7X5705kA3nvABnnsmjor4qYRnQkgtkYCkCMByJEA5EgAciQAORKAHAlAjgQgRwKQIwHIkQDkSAByJAA5EoAcCUCOBCBHApAjAciRAORIAHIkADkSgBwJQI4EIEcCkCMByJEA5EgAciQAORKAHAlAjgQgRwKQIwHIkQDkSAByJAA5EoAcCUCOBCBHApDzD5d+UnG9FrasAAAAAElFTkSuQmCC">
     <style>
-        /* Custom Styles for Modern Dashboard & Sidebar */
+        /* ===== RESET & THEME VARIABLES ===== */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
         :root {
-            --sidebar-width: 100px;
+            --sidebar-w: 78px;
+            --bg-page: #f6f3fe;
+            --bg-gradient: radial-gradient(ellipse at 86% 0%, #ded3fc 0%, #ede6fd 34%, #f6f3fe 70%, #f6f3fe 100%);
+            --sidebar-bg: rgba(255, 255, 255, 0.92);
+            --sidebar-border: rgba(124, 58, 237, 0.08);
+            --card-bg: #ffffff;
+            --card-border: rgba(229, 231, 235, 0.9);
+            --table-head-bg: #faf9ff;
+            --row-hover: #faf8ff;
+            --row-border: #f3f1fa;
+            --text-dark: #1e1b4b;
+            --text-body: #374151;
+            --text-gray: #6b7280;
+            --text-muted: #9ca3af;
+            --purple: #7c3aed;
+            --purple-soft: #ede9fe;
+            --input-bg: #faf9fe;
+            --input-border: #e5e7eb;
+            --shadow-card: 0 4px 20px rgba(124, 58, 237, 0.05), 0 1px 3px rgba(0, 0, 0, 0.03);
+            --shadow-hover: 0 8px 30px rgba(124, 58, 237, 0.12), 0 2px 6px rgba(0, 0, 0, 0.04);
+            --radius: 18px;
+            --transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+            --font-display: 'Outfit', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            --wms-card-bg: #f8f7fc;
+            --wms-border: #ebe8f5;
         }
+
+        html.dark-theme {
+            --bg-page: #080c14;
+            --bg-gradient: radial-gradient(ellipse at 86% 0%, rgba(99,102,241,0.16) 0%, rgba(15,23,42,0.9) 45%, #080c14 100%);
+            --sidebar-bg: #0d1220;
+            --sidebar-border: rgba(255, 255, 255, 0.06);
+            --card-bg: rgba(17, 24, 39, 0.92);
+            --card-border: rgba(255, 255, 255, 0.06);
+            --table-head-bg: rgba(15, 23, 42, 0.95);
+            --row-hover: rgba(255, 255, 255, 0.03);
+            --row-border: rgba(255, 255, 255, 0.04);
+            --text-dark: #f8fafc;
+            --text-body: #cbd5e1;
+            --text-gray: #94a3b8;
+            --text-muted: #64748b;
+            --purple: #818cf8;
+            --purple-soft: rgba(99, 102, 241, 0.18);
+            --input-bg: rgba(9, 12, 24, 0.65);
+            --input-border: rgba(255, 255, 255, 0.08);
+            --shadow-card: 0 8px 28px rgba(0, 0, 0, 0.35);
+            --shadow-hover: 0 14px 36px rgba(0, 0, 0, 0.45);
+            --wms-card-bg: rgba(30, 41, 59, 0.5);
+            --wms-border: rgba(255, 255, 255, 0.06);
+        }
+
         body {
-            background-color: #080c14;
-            color: #f8fafc;
-            font-family: 'Inter', 'Outfit', sans-serif;
-            margin: 0;
-            padding: 0;
+            background: var(--bg-page);
+            color: var(--text-body);
+            font-family: var(--font-body);
             display: flex;
             min-height: 100vh;
             overflow-x: hidden;
         }
-        .app-container {
-            display: flex;
-            width: 100vw;
-            min-height: 100vh;
-        }
-        
-        /* Sidebar styling */
+
+        .app-container { display: flex; width: 100vw; min-height: 100vh; position: relative; }
+
+        /* ===== SIDEBAR (LIGHT LAVENDER) ===== */
         .sidebar {
-            width: var(--sidebar-width);
-            background: #0d1220;
-            border-right: 1px solid rgba(255, 255, 255, 0.05);
+            width: var(--sidebar-w);
+            background: var(--sidebar-bg);
+            border-right: 1px solid var(--sidebar-border);
+            backdrop-filter: blur(20px);
             display: flex;
             flex-direction: column;
             align-items: center;
-            padding: 24px 0;
+            padding: 20px 0;
             flex-shrink: 0;
             justify-content: space-between;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            z-index: 30;
         }
         .sidebar-brand {
-            width: 48px;
-            height: 48px;
-            border-radius: 14px;
-            background: linear-gradient(135deg, #a855f7, #6366f1);
+            width: 42px;
+            height: 42px;
+            border-radius: 13px;
+            background: linear-gradient(135deg, #7c3aed, #6366f1);
             display: flex;
             align-items: center;
             justify-content: center;
             color: #fff;
-            box-shadow: 0 8px 24px rgba(168, 85, 247, 0.4);
-            margin-bottom: 32px;
+            box-shadow: 0 6px 18px rgba(124, 58, 237, 0.35);
+            margin-bottom: 24px;
         }
-        .sidebar-brand i, .sidebar-brand svg {
-            width: 24px;
-            height: 24px;
-        }
+        .sidebar-brand svg { width: 21px; height: 21px; }
+
         .sidebar-nav {
             display: flex;
             flex-direction: column;
-            gap: 16px;
+            gap: 6px;
             width: 100%;
             align-items: center;
             flex-grow: 1;
         }
         .sidebar-item {
-            width: 76px;
-            height: 76px;
-            border-radius: 18px;
+            width: 58px;
+            height: 56px;
+            border-radius: 14px;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            color: #64748b;
+            color: var(--text-gray);
             text-decoration: none;
-            gap: 6px;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            gap: 4px;
+            transition: var(--transition);
             border: 1px solid transparent;
         }
-        .sidebar-item i, .sidebar-item svg {
-            width: 22px;
-            height: 22px;
-            transition: transform 0.3s;
-        }
-        .sidebar-item span {
-            font-size: 10px;
-            font-weight: 600;
-            letter-spacing: -0.01em;
-        }
+        .sidebar-item svg { width: 19px; height: 19px; transition: transform 0.2s; }
+        .sidebar-item span { font-size: 10px; font-weight: 600; letter-spacing: -0.01em; }
         .sidebar-item:hover {
-            color: #a78bfa;
-            background: rgba(168, 85, 247, 0.08);
+            color: var(--purple);
+            background: var(--purple-soft);
         }
-        .sidebar-item:hover i, .sidebar-item:hover svg {
-            transform: scale(1.1);
-        }
+        .sidebar-item:hover svg { transform: scale(1.08); }
         .sidebar-item.active {
-            color: #ffffff;
-            background: rgba(139, 92, 246, 0.18);
-            border: 1px solid rgba(139, 92, 246, 0.25);
-            box-shadow: inset 0 0 12px rgba(139, 92, 246, 0.1);
+            color: var(--purple);
+            background: var(--purple-soft);
+            border-color: rgba(124, 58, 237, 0.16);
+            font-weight: 700;
         }
+
         .sidebar-footer {
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 6px;
+            gap: 4px;
             text-align: center;
         }
-        .status-badge {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 4px;
-        }
         .status-dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background-color: #10b981;
-            box-shadow: 0 0 8px #10b981;
+            width: 8px; height: 8px; border-radius: 50%;
+            background: #10b981;
+            box-shadow: 0 0 8px rgba(16, 185, 129, 0.7);
         }
-        .status-label {
-            font-size: 9px;
-            font-weight: 700;
-            color: #475569;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-        .status-name {
-            font-size: 10px;
-            font-weight: 700;
-            color: #64748b;
-            line-height: 1.2;
-        }
-        
-        /* Main view wrapper */
+        .status-label { font-size: 8px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+        .status-name { font-size: 10px; font-weight: 700; color: #10b981; }
+
+        /* ===== MAIN WRAPPER & DECORATIVE WAVES ===== */
         .main-wrapper {
-            flex-grow: 1;
-            padding: 32px;
+            flex: 1;
+            padding: 24px 28px 36px;
             display: flex;
             flex-direction: column;
-            gap: 24px;
+            gap: 18px;
             overflow-y: auto;
             max-height: 100vh;
+            background: var(--bg-gradient);
+            position: relative;
+        }
+        .main-wrapper::-webkit-scrollbar { width: 5px; }
+        .main-wrapper::-webkit-scrollbar-thumb { background: #ddd6fe; border-radius: 5px; }
+
+        .bg-decorative-waves {
+            position: absolute;
+            top: 0; right: 0;
+            width: 65%;
+            max-width: 950px;
+            height: 240px;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+        html.dark-theme .bg-decorative-waves { opacity: 0.12; }
+        .bg-decorative-waves svg { width: 100%; height: 100%; }
+
+        .content-layer {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
         }
 
-        /* Top bar styling */
+        /* ===== HEADER TOP ===== */
         .header-top {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            width: 100%;
+            gap: 14px;
+            flex-wrap: wrap;
         }
         .header-title-section h1 {
-            font-size: 24px;
+            font-size: 22px;
             font-weight: 800;
-            color: #ffffff;
-            margin: 0 0 4px 0;
-            font-family: 'Outfit', sans-serif;
+            color: var(--text-dark);
+            font-family: var(--font-display);
             letter-spacing: -0.02em;
+            line-height: 1.2;
         }
         .header-subtitle-section {
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 7px;
             font-size: 12px;
-            color: #64748b;
+            color: var(--text-gray);
             font-weight: 500;
+            margin-top: 3px;
         }
         .header-sync-dot {
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background-color: #10b981;
+            width: 7px; height: 7px; border-radius: 50%;
+            background: #10b981;
+            box-shadow: 0 0 8px rgba(16, 185, 129, 0.7);
             display: inline-block;
-            box-shadow: 0 0 8px #10b981;
         }
-        
-        /* Header actions */
-        .header-actions {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
+
+        .header-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
         .btn-excel {
-            background: rgba(16, 185, 129, 0.06);
-            color: #34d399;
-            border: 1px solid rgba(16, 185, 129, 0.25);
-            padding: 10px 18px;
+            background: var(--card-bg);
+            color: #059669;
+            border: 1px solid #d1fae5;
+            padding: 8px 16px;
             border-radius: 12px;
-            font-size: 13px;
-            font-weight: 600;
-            display: flex;
+            font-size: 12.5px;
+            font-weight: 700;
+            display: inline-flex;
             align-items: center;
-            gap: 8px;
+            gap: 7px;
             cursor: pointer;
-            transition: all 0.25s;
+            box-shadow: var(--shadow-card);
+            transition: var(--transition);
         }
         .btn-excel:hover {
-            background: rgba(16, 185, 129, 0.15);
-            border-color: rgba(16, 185, 129, 0.4);
+            background: #ecfdf5;
+            border-color: #6ee7b7;
             transform: translateY(-1px);
         }
+        html.dark-theme .btn-excel {
+            background: rgba(16, 185, 129, 0.1);
+            border-color: rgba(16, 185, 129, 0.3);
+            color: #34d399;
+        }
+
         .action-icon-btn {
-            background: rgba(30, 41, 59, 0.4);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            color: #94a3b8;
-            width: 40px;
-            height: 40px;
-            border-radius: 12px;
-            display: flex;
+            width: 38px; height: 38px;
+            border-radius: 50%;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            color: var(--text-gray);
+            display: inline-flex;
             align-items: center;
             justify-content: center;
             cursor: pointer;
-            transition: all 0.25s;
+            font-size: 17px;
+            box-shadow: var(--shadow-card);
+            transition: var(--transition);
         }
         .action-icon-btn:hover {
-            background: rgba(255, 255, 255, 0.05);
-            color: #ffffff;
-            border-color: rgba(255, 255, 255, 0.1);
+            border-color: var(--purple);
+            color: var(--purple);
+            transform: translateY(-1px);
         }
-        .btn-badge-toggle {
-            background: rgba(245, 158, 11, 0.1);
-            color: #fbbf24;
-            border: 1px solid rgba(245, 158, 11, 0.2);
-            font-size: 11px;
-            font-weight: 700;
-            padding: 4px 10px;
-            border-radius: 20px;
-            height: 24px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
+
         .btn-refresh-accent {
-            background: linear-gradient(135deg, #a855f7, #6366f1);
+            background: linear-gradient(135deg, #7c3aed, #6366f1);
             border: none;
             color: #ffffff;
-            padding: 10px 18px;
+            padding: 9px 18px;
             border-radius: 12px;
-            font-size: 13px;
-            font-weight: 600;
-            display: flex;
+            font-size: 12.5px;
+            font-weight: 700;
+            display: inline-flex;
             align-items: center;
-            gap: 8px;
+            gap: 7px;
             cursor: pointer;
-            box-shadow: 0 4px 14px rgba(99, 102, 241, 0.3);
-            transition: all 0.25s;
+            box-shadow: 0 4px 14px rgba(124, 58, 237, 0.32);
+            transition: var(--transition);
         }
         .btn-refresh-accent:hover {
             transform: translateY(-1px);
-            box-shadow: 0 6px 20px rgba(99, 102, 241, 0.45);
+            box-shadow: 0 6px 20px rgba(124, 58, 237, 0.45);
         }
+        .btn-refresh-accent.spinning i { animation: spin 1s linear infinite; }
+        @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
 
-        /* Redesigned Stat Cards with line chart background */
+        /* ===== 4 BENTO STAT CARDS ===== */
         .dashboard-stats {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
@@ -272,169 +308,169 @@
             width: 100%;
         }
         .stat-card-custom {
-            background: linear-gradient(145deg, rgba(20, 26, 42, 0.8), rgba(9, 12, 24, 0.95));
-            border: 1px solid rgba(255, 255, 255, 0.03);
-            border-radius: 24px;
-            padding: 24px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius);
+            padding: 18px 20px;
             display: flex;
             flex-direction: column;
-            gap: 16px;
+            gap: 12px;
             position: relative;
             overflow: hidden;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
             cursor: pointer;
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
-        }
-        .stat-card-custom::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            border-radius: 24px;
-            padding: 1px;
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.01));
-            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-            -webkit-mask-composite: xor;
-            mask-composite: exclude;
-            pointer-events: none;
+            box-shadow: var(--shadow-card);
+            transition: var(--transition);
         }
         .stat-card-custom:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
         }
-        
-        /* Specific glowing styles */
-        .stat-card-custom.purple-glow:hover { border-color: rgba(168, 85, 247, 0.35); }
-        .stat-card-custom.green-glow:hover { border-color: rgba(16, 185, 129, 0.35); }
-        .stat-card-custom.red-glow:hover { border-color: rgba(239, 68, 68, 0.35); }
-        .stat-card-custom.yellow-glow:hover { border-color: rgba(245, 158, 11, 0.35); }
+
+        /* Pastel card gradients like reference */
+        .stat-card-custom.purple-glow { background: linear-gradient(135deg, var(--card-bg) 52%, #eef2ff 100%); border-color: rgba(79, 70, 229, 0.14); }
+        .stat-card-custom.green-glow  { background: linear-gradient(135deg, var(--card-bg) 52%, #ecfdf5 100%); border-color: rgba(16, 185, 129, 0.15); }
+        .stat-card-custom.red-glow    { background: linear-gradient(135deg, var(--card-bg) 52%, #fff7ed 100%); border-color: rgba(249, 115, 22, 0.16); }
+        .stat-card-custom.yellow-glow { background: linear-gradient(135deg, var(--card-bg) 52%, #f5f3ff 100%); border-color: rgba(139, 92, 246, 0.16); }
+
+        html.dark-theme .stat-card-custom.purple-glow,
+        html.dark-theme .stat-card-custom.green-glow,
+        html.dark-theme .stat-card-custom.red-glow,
+        html.dark-theme .stat-card-custom.yellow-glow {
+            background: var(--card-bg);
+            border-color: var(--card-border);
+        }
 
         .stat-card-custom-header {
             display: flex;
-            justify-content: flex-start;
+            align-items: center;
+            gap: 10px;
+            z-index: 2;
         }
         .stat-card-icon-box {
-            width: 48px;
-            height: 48px;
-            border-radius: 14px;
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 20px;
+            flex-shrink: 0;
         }
-        .stat-card-custom.purple-glow .stat-card-icon-box { background: rgba(168, 85, 247, 0.1); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.2); }
-        .stat-card-custom.green-glow .stat-card-icon-box { background: rgba(16, 185, 129, 0.1); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.2); }
-        .stat-card-custom.red-glow .stat-card-icon-box { background: rgba(239, 68, 68, 0.1); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.2); }
-        .stat-card-custom.yellow-glow .stat-card-icon-box { background: rgba(245, 158, 11, 0.1); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.2); }
+        .stat-card-icon-box svg { width: 18px; height: 18px; }
+        .stat-card-custom.purple-glow .stat-card-icon-box { background: #e0e7ff; color: #4f46e5; }
+        .stat-card-custom.green-glow  .stat-card-icon-box { background: #d1fae5; color: #059669; }
+        .stat-card-custom.red-glow    .stat-card-icon-box { background: #ffedd5; color: #ea580c; }
+        .stat-card-custom.yellow-glow .stat-card-icon-box { background: #ede9fe; color: #7c3aed; }
+
+        .stat-card-title {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--text-dark);
+            letter-spacing: -0.01em;
+        }
 
         .stat-card-body {
             display: flex;
             flex-direction: column;
-            gap: 2px;
+            gap: 3px;
             z-index: 2;
         }
-        .stat-card-title {
-            font-size: 11px;
-            font-weight: 700;
-            color: #64748b;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
         .stat-card-val {
-            font-size: 34px;
+            font-size: 30px;
             font-weight: 800;
-            color: #ffffff;
-            font-family: 'Outfit', sans-serif;
+            color: var(--text-dark);
+            font-family: var(--font-display);
             line-height: 1.1;
         }
         .stat-card-subtext {
-            font-size: 12px;
-            font-weight: 500;
-            color: #475569;
-            margin-top: 4px;
+            font-size: 11px;
+            font-weight: 600;
+            color: #10b981;
+            margin-top: 2px;
         }
+        .stat-card-custom.red-glow .stat-card-subtext { color: #ef4444; }
+        .stat-card-custom.yellow-glow .stat-card-subtext { color: #7c3aed; }
+
         .stat-card-chart {
             position: absolute;
             bottom: 0;
             right: 0;
-            width: 140px;
-            height: 60px;
+            width: 128px;
+            height: 54px;
             pointer-events: none;
             z-index: 1;
         }
 
-        /* Toolbar Styling */
+        /* ===== TOOLBAR ===== */
         .toolbar-custom {
-            background: rgba(15, 22, 38, 0.5);
-            border: 1px solid rgba(255, 255, 255, 0.03);
-            border-radius: 20px;
-            padding: 12px 20px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 10px 14px;
             display: flex;
             align-items: center;
-            gap: 16px;
+            gap: 12px;
             width: 100%;
+            box-shadow: var(--shadow-card);
         }
-        .search-container {
-            position: relative;
-            flex-grow: 1;
-        }
-        .search-container i, .search-container svg {
+        .search-container { position: relative; flex-grow: 1; }
+        .search-container i {
             position: absolute;
-            left: 16px;
+            left: 14px;
             top: 50%;
             transform: translateY(-50%);
-            color: #64748b;
-            font-size: 18px;
+            color: var(--text-muted);
+            font-size: 17px;
             pointer-events: none;
         }
         .search-input-custom {
             width: 100%;
-            background: rgba(9, 12, 24, 0.6);
-            border: 1px solid rgba(255, 255, 255, 0.04);
+            background: var(--input-bg);
+            border: 1px solid var(--input-border);
             border-radius: 12px;
-            padding: 10px 16px 10px 46px;
-            color: #ffffff;
-            font-size: 14px;
+            padding: 9px 14px 9px 40px;
+            color: var(--text-dark);
+            font-size: 13px;
             outline: none;
-            transition: all 0.25s;
+            transition: var(--transition);
         }
+        .search-input-custom::placeholder { color: var(--text-muted); }
         .search-input-custom:focus {
-            border-color: rgba(99, 102, 241, 0.4);
-            background: rgba(9, 12, 24, 0.8);
-            box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15);
+            border-color: var(--purple);
+            background: var(--card-bg);
+            box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
         }
         .filter-select-custom {
-            background: rgba(9, 12, 24, 0.6);
-            border: 1px solid rgba(255, 255, 255, 0.04);
-            color: #ffffff;
-            padding: 10px 16px;
+            background: var(--card-bg);
+            border: 1px solid var(--input-border);
+            color: var(--text-dark);
+            padding: 9px 14px;
             border-radius: 12px;
-            font-size: 14px;
+            font-size: 13px;
+            font-weight: 500;
             outline: none;
             cursor: pointer;
             min-width: 200px;
-            transition: all 0.25s;
+            transition: var(--transition);
         }
-        .filter-select-custom:focus {
-            border-color: rgba(99, 102, 241, 0.4);
-        }
+        .filter-select-custom:focus { border-color: var(--purple); }
         .badge-count {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            color: #94a3b8;
+            background: var(--purple-soft);
+            border: 1px solid rgba(124, 58, 237, 0.16);
+            color: var(--purple);
             font-size: 12px;
-            font-weight: 600;
-            padding: 8px 16px;
+            font-weight: 700;
+            padding: 8px 14px;
             border-radius: 12px;
             white-space: nowrap;
         }
 
-        /* Beautiful Table and Row Formatting */
+        /* ===== MAIN TABLE ===== */
         .table-custom-wrap {
-            background: rgba(15, 22, 38, 0.5);
-            border: 1px solid rgba(255, 255, 255, 0.03);
-            border-radius: 24px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius);
             overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            box-shadow: var(--shadow-card);
             width: 100%;
         }
         .table-custom {
@@ -443,69 +479,73 @@
             text-align: left;
         }
         .table-custom th {
-            padding: 16px 24px;
-            font-size: 11px;
+            padding: 13px 20px;
+            font-size: 10.5px;
             font-weight: 700;
-            color: #64748b;
+            color: var(--text-gray);
             text-transform: uppercase;
             letter-spacing: 0.05em;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            background: var(--table-head-bg);
+            border-bottom: 1px solid var(--row-border);
             cursor: pointer;
             user-select: none;
+            position: sticky;
+            top: 0;
+            z-index: 5;
         }
-        .table-custom th:hover {
-            color: #ffffff;
-        }
+        .table-custom th:hover { color: var(--purple); }
         .table-custom td {
-            padding: 14px 24px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.02);
-            font-size: 14px;
+            padding: 12px 20px;
+            border-bottom: 1px solid var(--row-border);
+            font-size: 13px;
             vertical-align: middle;
-            color: #cbd5e1;
+            color: var(--text-body);
         }
-        .table-custom tbody tr {
-            transition: all 0.2s;
-            cursor: pointer;
-        }
-        .table-custom tbody tr:hover {
-            background: rgba(255, 255, 255, 0.02);
-        }
-        
-        /* Cell design details */
-        .product-cell {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
+        .table-custom tbody tr { transition: background 0.15s; cursor: pointer; }
+        .table-custom tbody tr:hover { background: var(--row-hover); }
+        .table-custom tbody tr:last-child td { border-bottom: none; }
+
+        .td-idx { color: var(--text-muted); font-weight: 600; font-size: 12px; }
+        .td-sys { font-weight: 700; color: var(--text-dark); }
+        .td-act { font-weight: 700; }
+        .td-act-pos { color: #2563eb; }
+        .td-act-zero { color: var(--text-muted); font-weight: 500; }
+        .td-action-cell { text-align: center; }
+
         .product-thumb {
-            width: 44px;
-            height: 44px;
+            width: 42px;
+            height: 42px;
             border-radius: 10px;
             object-fit: contain;
-            background: #1e293b;
-            border: 1px solid rgba(255, 255, 255, 0.05);
+            background: #ffffff;
+            border: 1px solid var(--card-border);
             padding: 2px;
         }
         .product-name-info {
             display: flex;
             flex-direction: column;
             gap: 2px;
-            max-width: 400px;
+            max-width: 420px;
         }
         .product-title {
             font-weight: 600;
-            color: #ffffff;
+            color: var(--text-dark);
             font-size: 13px;
-            line-height: 1.3;
+            line-height: 1.35;
         }
         .product-sku {
-            font-family: 'Courier New', monospace;
+            font-family: 'JetBrains Mono', 'Courier New', monospace;
             font-size: 11px;
-            color: #64748b;
-            letter-spacing: 0.02em;
+            color: var(--text-gray);
         }
-        
-        /* Capsule red badge for Chưa Kiểm / Gap */
+        mark {
+            background: #fef08a;
+            color: #1e1b4b;
+            padding: 0 2px;
+            border-radius: 3px;
+        }
+
+        /* Gap Capsules */
         .badge-gap-capsule {
             display: inline-flex;
             align-items: center;
@@ -514,150 +554,301 @@
             border-radius: 20px;
             font-weight: 700;
             font-size: 12px;
-            background: rgba(239, 68, 68, 0.12);
-            border: 1px solid rgba(239, 68, 68, 0.25);
-            color: #f87171;
-            min-width: 54px;
+            background: #ffe4e6;
+            border: 1px solid #fecdd3;
+            color: #e11d48;
+            min-width: 52px;
         }
         .badge-gap-capsule.ok {
-            background: rgba(16, 185, 129, 0.12);
-            border-color: rgba(16, 185, 129, 0.25);
-            color: #34d399;
+            background: #dcfce7;
+            border-color: #bbf7d0;
+            color: #059669;
         }
         .badge-gap-capsule.surplus {
-            background: rgba(59, 130, 246, 0.12);
-            border-color: rgba(59, 130, 246, 0.25);
-            color: #60a5fa;
+            background: #dbeafe;
+            border-color: #bfdbfe;
+            color: #2563eb;
         }
-        
-        /* Action cloud button */
+
         .btn-action-cloud {
-            width: 36px;
-            height: 36px;
+            width: 34px;
+            height: 34px;
             border-radius: 50%;
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            color: #94a3b8;
-            display: flex;
+            background: var(--purple-soft);
+            border: 1px solid rgba(124, 58, 237, 0.16);
+            color: var(--purple);
+            display: inline-flex;
             align-items: center;
             justify-content: center;
             cursor: pointer;
-            transition: all 0.2s;
+            transition: var(--transition);
+            font-size: 16px;
         }
-        .btn-action-cloud:hover {
-            background: rgba(99, 102, 241, 0.15);
-            border-color: rgba(99, 102, 241, 0.35);
-            color: #a78bfa;
-            transform: scale(1.05);
+        .btn-action-cloud:hover:not(:disabled) {
+            background: var(--purple);
+            color: #ffffff;
+            transform: scale(1.06);
         }
         .btn-action-cloud.synced {
-            background: rgba(16, 185, 129, 0.1);
-            border-color: rgba(16, 185, 129, 0.3);
-            color: #34d399;
+            background: #dcfce7;
+            border-color: #bbf7d0;
+            color: #059669;
+            cursor: default;
+        }
+        .empty-state {
+            padding: 70px 20px !important;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 13px;
         }
 
-        /* Pagination design override */
+        /* Pagination */
         .pagination-container {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 16px 24px;
-            background: rgba(9, 12, 24, 0.4);
-            border-top: 1px solid rgba(255, 255, 255, 0.03);
+            padding: 14px 20px;
+            background: var(--table-head-bg);
+            border-top: 1px solid var(--row-border);
         }
-        .pagination-info {
-            font-size: 13px;
-            color: #64748b;
-        }
-        .pagination-info b {
-            color: #ffffff;
-        }
-        .pagination-buttons {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
+        .pagination-info { font-size: 12.5px; color: var(--text-gray); }
+        .pagination-info b { color: var(--text-dark); }
+        .pagination-buttons { display: flex; align-items: center; gap: 5px; }
         .pagination-btn {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            color: #94a3b8;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            color: var(--text-gray);
             width: 32px;
             height: 32px;
-            border-radius: 8px;
+            border-radius: 9px;
             display: flex;
             align-items: center;
             justify-content: center;
             cursor: pointer;
-            transition: all 0.2s;
-            font-size: 13px;
+            transition: var(--transition);
+            font-size: 12.5px;
             font-weight: 600;
         }
-        .pagination-btn:hover:not([disabled]) {
-            background: rgba(255, 255, 255, 0.08);
-            color: #ffffff;
-        }
+        .pagination-btn:hover:not([disabled]) { border-color: var(--purple); color: var(--purple); }
         .pagination-btn.active {
-            background: #6366f1;
-            border-color: #6366f1;
+            background: var(--purple);
+            border-color: var(--purple);
             color: #ffffff;
-            box-shadow: 0 0 12px rgba(99, 102, 241, 0.4);
+            box-shadow: 0 3px 10px rgba(124, 58, 237, 0.3);
         }
-        .pagination-btn[disabled] {
-            opacity: 0.3;
-            cursor: not-allowed;
+        .pagination-btn[disabled] { opacity: 0.35; cursor: not-allowed; }
+
+        /* ===== STATUS BANNER ===== */
+        #statusBanner {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 3000;
+        }
+        .banner {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 20px;
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 13px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            box-shadow: 0 10px 30px rgba(124, 58, 237, 0.14);
+            color: var(--text-dark);
+        }
+        .banner.loading i { color: var(--purple); }
+        .banner.success { border-color: #a7f3d0; color: #059669; }
+        .banner.error { border-color: #fecaca; color: #dc2626; }
+
+        /* ===== TOKEN PANEL ===== */
+        .token-panel {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: var(--radius);
+            padding: 20px;
+            box-shadow: var(--shadow-card);
+        }
+        .token-panel-header {
+            display: flex; justify-content: space-between; align-items: center;
+            font-family: var(--font-display); font-weight: 700; font-size: 15px;
+            color: var(--text-dark); margin-bottom: 14px;
+        }
+        .token-panel-close { background: none; border: none; color: var(--text-gray); font-size: 22px; cursor: pointer; }
+        .token-panel-body label { display: block; font-size: 12px; color: var(--text-gray); margin-bottom: 8px; }
+        .token-panel-body textarea {
+            width: 100%; padding: 10px 12px; border-radius: 10px;
+            border: 1px solid var(--input-border); background: var(--input-bg);
+            color: var(--text-dark); font-family: monospace; font-size: 12px;
+        }
+        .token-row { margin-bottom: 12px; }
+        .btn-token-extract, .btn-token-test {
+            padding: 8px 18px; border-radius: 10px; border: none;
+            font-weight: 600; cursor: pointer; font-size: 12.5px; margin-right: 8px;
+        }
+        .btn-token-extract { background: var(--purple); color: #fff; }
+        .btn-token-test { background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe; }
+        .token-extracted, .token-test-result {
+            background: var(--wms-card-bg); border-radius: 10px; padding: 12px;
+            margin-top: 8px; font-size: 12px; border: 1px solid var(--wms-border);
         }
 
-        /* Responsive Mobile Layout for Stats Cards */
+        /* ===== MODALS ===== */
+        .modal-overlay {
+            position: fixed; inset: 0;
+            background: rgba(15, 10, 40, 0.55);
+            backdrop-filter: blur(6px);
+            display: flex; align-items: center; justify-content: center;
+            z-index: 2000;
+            opacity: 0; visibility: hidden;
+            transition: all 0.25s ease;
+            padding: 16px;
+        }
+        .modal-overlay.active,
+        .modal-overlay.flex { opacity: 1; visibility: visible; }
+        .modal-overlay.hidden { display: none !important; }
+
+        .modal-box {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 24px;
+            width: 100%; max-width: 720px; max-height: 90vh;
+            overflow: hidden; position: relative;
+            box-shadow: 0 25px 70px rgba(15, 10, 40, 0.25);
+            display: flex; flex-direction: column;
+            transform: translateY(16px) scale(0.96);
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .modal-overlay.active .modal-box { transform: translateY(0) scale(1); }
+        .modal-header {
+            padding: 20px 24px;
+            border-bottom: 1px solid var(--row-border);
+            display: flex; align-items: center; gap: 16px;
+        }
+        .modal-product-img {
+            width: 68px; height: 68px; border-radius: 14px; object-fit: contain;
+            background: #fff; padding: 4px; border: 1px solid var(--card-border);
+        }
+        .modal-title-wrap { flex: 1; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+        .modal-product-name { font-size: 16px; font-weight: 700; color: var(--text-dark); }
+        .modal-sku-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+        .modal-sku { font-family: monospace; font-size: 13px; color: var(--text-gray); font-weight: 600; }
+        .modal-body { padding: 20px 24px; overflow-y: auto; max-height: 68vh; }
+        .modal-close {
+            position: absolute; top: 16px; right: 16px;
+            background: var(--wms-card-bg); border: 1px solid var(--wms-border);
+            color: var(--text-gray); width: 34px; height: 34px; border-radius: 10px;
+            cursor: pointer; display: flex; align-items: center; justify-content: center;
+            font-size: 20px; transition: var(--transition); z-index: 10;
+        }
+        .modal-close:hover { background: #fee2e2; color: #ef4444; border-color: #fecaca; }
+
+        .badge-gap {
+            font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 20px;
+            display: inline-flex; align-items: center;
+        }
+        .badge-gap.ok { background: #dcfce7; color: #059669; }
+        .badge-gap.missing { background: #ffe4e6; color: #e11d48; }
+        .badge-gap.surplus { background: #dbeafe; color: #2563eb; }
+
+        .modal-new-blocks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 18px; }
+        .new-block {
+            border-radius: 14px; padding: 14px 10px; text-align: center;
+            display: flex; flex-direction: column; align-items: center; gap: 4px;
+        }
+        .new-block.bg-red { background: #ef4444; color: #fff; }
+        .new-block.bg-yellow { background: #f59e0b; color: #fff; }
+        .new-block.bg-green { background: #10b981; color: #fff; }
+        .new-block-label { font-size: 11px; font-weight: 700; opacity: 0.92; }
+        .new-block-val { font-family: var(--font-display); font-size: 22px; font-weight: 800; line-height: 1; }
+
+        .modal-extra-section {
+            background: var(--wms-card-bg);
+            border: 1px solid var(--wms-border);
+            border-radius: 14px;
+            padding: 18px;
+        }
+        .extra-title-text { font-size: 13px; color: var(--text-dark); font-weight: 700; margin-bottom: 14px; }
+        .extra-row { display: flex; align-items: flex-end; min-height: 24px; margin-bottom: 10px; }
+        .extra-row:last-child { margin-bottom: 0; }
+        .extra-lbl { font-size: 12.5px; color: var(--text-gray); font-weight: 500; }
+        .extra-line { flex: 1; border-bottom: 1px dashed var(--card-border); margin: 0 10px 5px; }
+        .extra-val { font-size: 13.5px; color: var(--text-dark); font-weight: 700; }
+
+        /* Category Modal classes */
+        .cat-modal-title { font-family: var(--font-display); font-size: 20px; font-weight: 800; color: var(--text-dark); text-transform: uppercase; }
+        .cat-modal-money-pill {
+            display: inline-flex; align-items: center; gap: 12px; margin-top: 10px;
+            background: var(--wms-card-bg); border: 1px solid var(--wms-border);
+            border-radius: 100px; padding: 6px 18px;
+        }
+        .cat-modal-money-lbl { font-size: 11px; color: var(--text-gray); font-weight: 700; text-transform: uppercase; }
+        .cat-modal-money-val { font-size: 16px; color: var(--purple); font-family: var(--font-display); }
+        .cat-modal-table-wrap {
+            background: var(--card-bg); border: 1px solid var(--wms-border);
+            border-radius: 14px; overflow: hidden; margin-top: 4px;
+        }
+        .table-scroll { overflow: auto; }
+        #catModalBody table { width: 100%; border-collapse: collapse; }
+        #catModalBody th {
+            padding: 11px 14px; font-size: 10.5px; font-weight: 700; color: var(--text-gray);
+            text-transform: uppercase; background: var(--table-head-bg); border-bottom: 1px solid var(--row-border);
+            position: sticky; top: 0; z-index: 2;
+        }
+        #catModalBody td { padding: 10px 14px; border-bottom: 1px solid var(--row-border); color: var(--text-body); font-size: 12.5px; }
+        #catModalBody .name-main { font-weight: 600; color: var(--text-dark); font-size: 13px; }
+        #catModalBody .name-sku { font-family: monospace; font-size: 11px; color: var(--text-gray); }
+        #catModalBody .td-img img { width: 40px; height: 40px; border-radius: 8px; object-fit: contain; background: #fff; border: 1px solid var(--card-border); }
+        .btn-row-out {
+            width: 32px; height: 32px; border-radius: 50%;
+            background: var(--purple-soft); border: 1px solid rgba(124,58,237,0.2);
+            color: var(--purple); cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+        }
+        .btn-row-out.synced { background: #dcfce7; border-color: #bbf7d0; color: #059669; }
+        .th-vertical { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 10px !important; text-align: center; }
+
+        /* Stat icon inside Category Modal */
+        .stat-icon { width: 48px; height: 48px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 22px; }
+        .stat-icon.blue { background: #e0e7ff; color: #4f46e5; }
+        .stat-icon.red { background: #ffe4e6; color: #e11d48; }
+        .stat-icon.yellow { background: #fef3c7; color: #d97706; }
+        .stat-icon.green { background: #d1fae5; color: #059669; }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .dashboard-stats { grid-template-columns: repeat(2, 1fr); }
+        }
         @media (max-width: 768px) {
-            .dashboard-stats {
-                grid-template-columns: repeat(2, 1fr) !important;
-                gap: 10px !important;
+            .app-container { flex-direction: column; padding-bottom: 68px; }
+            .sidebar {
+                position: fixed; bottom: 0; top: auto; left: 0; right: 0;
+                width: 100%; height: 64px; flex-direction: row; padding: 0 8px;
+                border-right: none; border-top: 1px solid var(--sidebar-border);
+                justify-content: space-around;
             }
-            .stat-card-custom {
-                padding: 12px 10px !important;
-                border-radius: 16px !important;
-                gap: 8px !important;
-            }
-            .stat-card-custom::before {
-                border-radius: 16px !important;
-            }
-            .stat-card-icon-box {
-                width: 32px !important;
-                height: 32px !important;
-                border-radius: 8px !important;
-                font-size: 16px !important;
-            }
-            .stat-card-icon-box i, .stat-card-icon-box svg {
-                width: 16px !important;
-                height: 16px !important;
-            }
-            .stat-card-title {
-                font-size: 9px !important;
-                letter-spacing: 0.02em !important;
-            }
-            .stat-card-val {
-                font-size: 20px !important;
-            }
-            .stat-card-subtext {
-                font-size: 9px !important;
-            }
-            .stat-card-chart {
-                width: 90px !important;
-                height: 35px !important;
-            }
+            .sidebar-logo-section, .sidebar-footer { display: none; }
+            .sidebar-nav { flex-direction: row; justify-content: space-around; gap: 0; }
+            .sidebar-item { width: auto; flex: 1; height: 54px; border-radius: 10px; }
+            .main-wrapper { padding: 16px; max-height: none; overflow-y: visible; }
+            .toolbar-custom { flex-direction: column; align-items: stretch; }
+            .filter-select-custom { width: 100%; }
+            .dashboard-stats { gap: 10px; }
+            .stat-card-custom { padding: 14px; }
+            .stat-card-val { font-size: 22px; }
+            .stat-card-chart { width: 88px; height: 36px; }
         }
     </style>
 </head>
 
 <body>
-    <div class="mesh-bg"></div>
-
     <div class="app-container">
         <!-- Sidebar Navigation -->
         <aside class="sidebar">
             <div class="sidebar-logo-section" style="display:flex; flex-direction:column; align-items:center;">
                 <div class="sidebar-brand">
-                    <i data-lucide="radar"></i>
+                    <i data-lucide="box"></i>
                 </div>
             </div>
             <nav class="sidebar-nav">
@@ -683,221 +874,226 @@
                 </a>
             </nav>
             <div class="sidebar-footer">
-                <div class="status-badge">
-                    <span class="status-dot"></span>
-                    <span class="status-label">Kho Dữ Liệu</span>
-                    <span class="status-name">Online</span>
-                </div>
+                <span class="status-dot"></span>
+                <span class="status-label">Kho Dữ Liệu</span>
+                <span class="status-name">Online</span>
             </div>
         </aside>
 
         <!-- Main View Area -->
         <main class="main-wrapper">
-            <header class="header-top">
-                <div class="header-title-section">
-                    <h1>Data Missing Tính Lệch</h1>
-                    <div class="header-subtitle-section">
-                        <span>Khớp dữ liệu theo thời gian thực</span>
-                        <span class="header-sync-dot"></span>
-                        <span id="syncStatusText">Đang đồng bộ</span>
-                    </div>
-                </div>
-                <div class="header-actions">
-                    <button class="btn-excel" id="exportBtn">
-                        <i class='bx bxs-file-export'></i>
-                        <span>Xuất Excel</span>
-                    </button>
-                    <button class="action-icon-btn" id="themeToggle" title="Chế độ sáng/tối">
-                        <i class='bx bx-sun'></i>
-                    </button>
-                    <button class="action-icon-btn" onclick="openPageNavigator()" title="Chuyển trang">
-                        <i class='bx bx-layer'></i>
-                    </button>
-                    <span class="btn-badge-toggle">On</span>
-                    <button class="btn-refresh-accent" id="refreshBtn">
-                        <i class='bx bx-refresh'></i>
-                        <span>Làm mới tính toán</span>
-                    </button>
-                </div>
-            </header>
-
-            <div class="token-panel" id="tokenPanel" style="display:none;">
-                <div class="token-panel-header">
-                    <span><i class='bx bx-key'></i> Token WMS</span>
-                    <button class="token-panel-close" id="tokenPanelClose">&times;</button>
-                </div>
-                <div class="token-panel-body">
-                    <div class="token-row">
-                        <label>Paste cookie string từ DevTools → Application → Cookies (copy tất cả cookies):</label>
-                        <textarea id="tokenCookieInput" rows="3" placeholder="_fbp=...; SID=...; session_token=..."></textarea>
-                    </div>
-                    <div class="token-row">
-                        <button class="btn-token-extract" id="tokenExtractBtn">Trích xuất & Lưu</button>
-                        <button class="btn-token-test" id="tokenTestBtn">Kiểm tra proxy</button>
-                    </div>
-                    <div class="token-extracted" id="tokenExtracted" style="display:none;">
-                        <div class="token-field"><strong>SID:</strong> <code id="tokenSidDisplay"></code></div>
-                        <div class="token-field"><strong>Token:</strong> <code id="tokenTokenDisplay"></code></div>
-                        <div class="token-field" id="tokenExtractStatus"></div>
-                    </div>
-                    <div class="token-test-result" id="tokenTestResult" style="display:none;"></div>
-                </div>
+            <!-- Decorative Lavender Waves -->
+            <div class="bg-decorative-waves" aria-hidden="true">
+                <svg viewBox="0 0 1000 260" fill="none" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M220 0 C440 75, 620 20, 800 72 C900 105, 965 68, 1000 42 L1000 0 Z" fill="#e5dcfe" opacity="0.55"/>
+                    <path d="M400 0 C560 95, 730 35, 880 108 C940 138, 980 125, 1000 100 L1000 0 Z" fill="#ddd2fc" opacity="0.65"/>
+                    <path d="M600 0 C710 62, 840 38, 945 82 L1000 68 L1000 0 Z" fill="#cfbdfb" opacity="0.5"/>
+                </svg>
             </div>
 
-            <!-- Dashboard Stats Row with Line Chart SVGs -->
-            <div class="dashboard-stats">
-                <div class="stat-card-custom purple-glow" onclick="openCatModal('all')">
-                    <div class="stat-card-custom-header">
-                        <div class="stat-card-icon-box">
-                            <i data-lucide="package"></i>
+            <div class="content-layer">
+                <header class="header-top">
+                    <div class="header-title-section">
+                        <h1>Data Missing Tính Lệch</h1>
+                        <div class="header-subtitle-section">
+                            <span>Tổng hợp dữ liệu theo thời gian thực</span>
+                            <span class="header-sync-dot"></span>
+                            <span id="syncStatusText">Đang đồng bộ</span>
                         </div>
                     </div>
-                    <div class="stat-card-body">
-                        <span class="stat-card-title">Tổng MÃ SKU</span>
-                        <span class="stat-card-val" id="statTotalSKU">—</span>
-                        <span class="stat-card-subtext" id="statTotalSKUSub">Tất cả sản phẩm</span>
+                    <div class="header-actions">
+                        <button class="btn-excel" id="exportBtn">
+                            <i class='bx bxs-file-export'></i>
+                            <span>Xuất Excel</span>
+                        </button>
+                        <button class="action-icon-btn xmas-toggle-btn active" id="xmasToggleBtn" title="Bật/Tắt hiệu ứng Giáng Sinh">
+                            <i class='bx bx-gift'></i>
+                        </button>
+                        <button class="action-icon-btn" onclick="openPageNavigator()" title="Chuyển trang">
+                            <i class='bx bx-layer'></i>
+                        </button>
+                        <button class="action-icon-btn" id="themeToggle" title="Chế độ sáng/tối">
+                            <i class='bx bx-moon'></i>
+                        </button>
+                        <button class="btn-refresh-accent" id="refreshBtn">
+                            <i class='bx bx-refresh'></i>
+                            <span>Làm mới dữ liệu</span>
+                        </button>
                     </div>
-                    <div class="stat-card-chart">
-                        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="card-chart">
-                            <defs>
-                                <linearGradient id="purple-grad" x1="0" y1="0" x2="0" y2="1">
-                                    <stop offset="0%" stop-color="rgba(168, 85, 247, 0.25)" />
-                                    <stop offset="100%" stop-color="rgba(168, 85, 247, 0)" />
-                                </linearGradient>
-                            </defs>
-                            <path d="M0,38 Q15,20 30,30 T60,15 T90,25 T100,10 L100,40 L0,40 Z" fill="url(#purple-grad)" />
-                            <path d="M0,38 Q15,20 30,30 T60,15 T90,25 T100,10" fill="none" stroke="#a855f7" stroke-width="2" />
-                        </svg>
+                </header>
+
+                <div class="token-panel" id="tokenPanel" style="display:none;">
+                    <div class="token-panel-header">
+                        <span><i class='bx bx-key'></i> Token WMS</span>
+                        <button class="token-panel-close" id="tokenPanelClose">&times;</button>
+                    </div>
+                    <div class="token-panel-body">
+                        <div class="token-row">
+                            <label>Paste cookie string từ DevTools → Application → Cookies (copy tất cả cookies):</label>
+                            <textarea id="tokenCookieInput" rows="3" placeholder="_fbp=...; SID=...; session_token=..."></textarea>
+                        </div>
+                        <div class="token-row">
+                            <button class="btn-token-extract" id="tokenExtractBtn">Trích xuất &amp; Lưu</button>
+                            <button class="btn-token-test" id="tokenTestBtn">Kiểm tra proxy</button>
+                        </div>
+                        <div class="token-extracted" id="tokenExtracted" style="display:none;">
+                            <div class="token-field"><strong>SID:</strong> <code id="tokenSidDisplay"></code></div>
+                            <div class="token-field"><strong>Token:</strong> <code id="tokenTokenDisplay"></code></div>
+                            <div class="token-field" id="tokenExtractStatus"></div>
+                        </div>
+                        <div class="token-test-result" id="tokenTestResult" style="display:none;"></div>
                     </div>
                 </div>
-                
-                <div class="stat-card-custom green-glow" onclick="openCatModal('ok')">
-                    <div class="stat-card-custom-header">
-                        <div class="stat-card-icon-box">
-                            <i data-lucide="shield-check"></i>
+
+                <!-- 4 Bento Stat Cards -->
+                <div class="dashboard-stats">
+                    <div class="stat-card-custom purple-glow" onclick="openCatModal('all')">
+                        <div class="stat-card-custom-header">
+                            <div class="stat-card-icon-box"><i data-lucide="package"></i></div>
+                            <span class="stat-card-title">Tổng MÃ SKU</span>
+                        </div>
+                        <div class="stat-card-body">
+                            <span class="stat-card-val" id="statTotalSKU">—</span>
+                            <span class="stat-card-subtext" id="statTotalSKUSub">Tất cả sản phẩm</span>
+                        </div>
+                        <div class="stat-card-chart">
+                            <svg viewBox="0 0 110 46" preserveAspectRatio="none" style="width:100%;height:100%;">
+                                <defs>
+                                    <linearGradient id="indigo-grad" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="rgba(79, 70, 229, 0.22)" />
+                                        <stop offset="100%" stop-color="rgba(79, 70, 229, 0)" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M0,40 Q18,22 36,30 T70,16 T96,24 T110,12 L110,46 L0,46 Z" fill="url(#indigo-grad)" />
+                                <path d="M0,40 Q18,22 36,30 T70,16 T96,24 T110,12" fill="none" stroke="#4f46e5" stroke-width="2.2" stroke-linecap="round"/>
+                                <circle cx="96" cy="24" r="3" fill="#4f46e5" stroke="#fff" stroke-width="1.5"/>
+                            </svg>
                         </div>
                     </div>
-                    <div class="stat-card-body">
-                        <span class="stat-card-title">SKU Khớp Hoàn Toàn</span>
-                        <span class="stat-card-val" id="statMatched">—</span>
-                        <span class="stat-card-subtext" id="statMatchedSub">0% tổng SKU</span>
-                    </div>
-                    <div class="stat-card-chart">
-                        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="card-chart">
-                            <defs>
-                                <linearGradient id="green-grad" x1="0" y1="0" x2="0" y2="1">
-                                    <stop offset="0%" stop-color="rgba(16, 185, 129, 0.25)" />
-                                    <stop offset="100%" stop-color="rgba(16, 185, 129, 0)" />
-                                </linearGradient>
-                            </defs>
-                            <path d="M0,35 Q20,38 40,20 T70,25 T100,5 L100,40 L0,40 Z" fill="url(#green-grad)" />
-                            <path d="M0,35 Q20,38 40,20 T70,25 T100,5" fill="none" stroke="#10b981" stroke-width="2" />
-                        </svg>
-                    </div>
-                </div>
 
-                <div class="stat-card-custom red-glow" onclick="openCatModal('missing')">
-                    <div class="stat-card-custom-header">
-                        <div class="stat-card-icon-box">
-                            <i data-lucide="layers"></i>
+                    <div class="stat-card-custom green-glow" onclick="openCatModal('ok')">
+                        <div class="stat-card-custom-header">
+                            <div class="stat-card-icon-box"><i data-lucide="shield-check"></i></div>
+                            <span class="stat-card-title">SKU Khớp Hoàn Toàn</span>
+                        </div>
+                        <div class="stat-card-body">
+                            <span class="stat-card-val" id="statMatched">—</span>
+                            <span class="stat-card-subtext" id="statMatchedSub">0% tổng SKU</span>
+                        </div>
+                        <div class="stat-card-chart">
+                            <svg viewBox="0 0 110 46" preserveAspectRatio="none" style="width:100%;height:100%;">
+                                <defs>
+                                    <linearGradient id="green-grad" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="rgba(16, 185, 129, 0.24)" />
+                                        <stop offset="100%" stop-color="rgba(16, 185, 129, 0)" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M0,38 Q22,40 42,24 T76,28 T110,10 L110,46 L0,46 Z" fill="url(#green-grad)" />
+                                <path d="M0,38 Q22,40 42,24 T76,28 T110,10" fill="none" stroke="#10b981" stroke-width="2.2" stroke-linecap="round"/>
+                                <circle cx="76" cy="28" r="3" fill="#10b981" stroke="#fff" stroke-width="1.5"/>
+                            </svg>
                         </div>
                     </div>
-                    <div class="stat-card-body">
-                        <span class="stat-card-title">SKU Thiếu (Missing)</span>
-                        <span class="stat-card-val" id="statMissing">—</span>
-                        <span class="stat-card-subtext" id="statMissingSub">0% tổng SKU</span>
-                    </div>
-                    <div class="stat-card-chart">
-                        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="card-chart">
-                            <defs>
-                                <linearGradient id="red-grad" x1="0" y1="0" x2="0" y2="1">
-                                    <stop offset="0%" stop-color="rgba(239, 68, 68, 0.25)" />
-                                    <stop offset="100%" stop-color="rgba(239, 68, 68, 0)" />
-                                </linearGradient>
-                            </defs>
-                            <path d="M0,30 Q25,35 50,15 T80,28 T100,12 L100,40 L0,40 Z" fill="url(#red-grad)" />
-                            <path d="M0,30 Q25,35 50,15 T80,28 T100,12" fill="none" stroke="#ef4444" stroke-width="2" />
-                        </svg>
-                    </div>
-                </div>
 
-                <div class="stat-card-custom yellow-glow" onclick="openCatModal('not_out')">
-                    <div class="stat-card-custom-header">
-                        <div class="stat-card-icon-box">
-                            <i data-lucide="search"></i>
+                    <div class="stat-card-custom red-glow" onclick="openCatModal('missing')">
+                        <div class="stat-card-custom-header">
+                            <div class="stat-card-icon-box"><i data-lucide="layers"></i></div>
+                            <span class="stat-card-title">SKU Thiếu (Missing)</span>
+                        </div>
+                        <div class="stat-card-body">
+                            <span class="stat-card-val" id="statMissing">—</span>
+                            <span class="stat-card-subtext" id="statMissingSub">0% tổng SKU</span>
+                        </div>
+                        <div class="stat-card-chart">
+                            <svg viewBox="0 0 110 46" preserveAspectRatio="none" style="width:100%;height:100%;">
+                                <defs>
+                                    <linearGradient id="orange-grad" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="rgba(249, 115, 22, 0.24)" />
+                                        <stop offset="100%" stop-color="rgba(249, 115, 22, 0)" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M0,36 Q26,38 52,18 T86,28 T110,14 L110,46 L0,46 Z" fill="url(#orange-grad)" />
+                                <path d="M0,36 Q26,38 52,18 T86,28 T110,14" fill="none" stroke="#f97316" stroke-width="2.2" stroke-linecap="round"/>
+                                <circle cx="94" cy="18" r="3.2" fill="#f97316" stroke="#fff" stroke-width="1.5"/>
+                            </svg>
                         </div>
                     </div>
-                    <div class="stat-card-body">
-                        <span class="stat-card-title">SKU Tìm Thấy Chưa Kiểm</span>
-                        <span class="stat-card-val" id="statNotOut">—</span>
-                        <span class="stat-card-subtext" id="statNotOutSub">0% tổng SKU</span>
+
+                    <div class="stat-card-custom yellow-glow" onclick="openCatModal('not_out')">
+                        <div class="stat-card-custom-header">
+                            <div class="stat-card-icon-box"><i data-lucide="search"></i></div>
+                            <span class="stat-card-title">SKU Tìm Thấy Chưa Kiểm</span>
+                        </div>
+                        <div class="stat-card-body">
+                            <span class="stat-card-val" id="statNotOut">—</span>
+                            <span class="stat-card-subtext" id="statNotOutSub">0% tổng SKU</span>
+                        </div>
+                        <div class="stat-card-chart">
+                            <svg viewBox="0 0 110 46" preserveAspectRatio="none" style="width:100%;height:100%;">
+                                <defs>
+                                    <linearGradient id="purple-grad" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="rgba(139, 92, 246, 0.24)" />
+                                        <stop offset="100%" stop-color="rgba(139, 92, 246, 0)" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M0,38 Q18,40 38,24 T70,30 T110,14 L110,46 L0,46 Z" fill="url(#purple-grad)" />
+                                <path d="M0,38 Q18,40 38,24 T70,30 T110,14" fill="none" stroke="#8b5cf6" stroke-width="2.2" stroke-linecap="round"/>
+                                <circle cx="88" cy="22" r="3" fill="#8b5cf6" stroke="#fff" stroke-width="1.5"/>
+                            </svg>
+                        </div>
                     </div>
-                    <div class="stat-card-chart">
-                        <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="card-chart">
-                            <defs>
-                                <linearGradient id="yellow-grad" x1="0" y1="0" x2="0" y2="1">
-                                    <stop offset="0%" stop-color="rgba(245, 158, 11, 0.25)" />
-                                    <stop offset="100%" stop-color="rgba(245, 158, 11, 0)" />
-                                </linearGradient>
-                            </defs>
-                            <path d="M0,35 Q15,37 35,22 T65,30 T100,15 L100,40 L0,40 Z" fill="url(#yellow-grad)" />
-                            <path d="M0,35 Q15,37 35,22 T65,30 T100,15" fill="none" stroke="#f59e0b" stroke-width="2" />
-                        </svg>
+                </div>
+
+                <div id="statusBanner" style="display:none;">
+                    <div class="banner loading" id="bannerInner">
+                        <i class='bx bx-loader-alt bx-spin'></i>
+                        <span>Đang phân tích số liệu chênh lệch...</span>
                     </div>
                 </div>
-            </div>
 
-            <div id="statusBanner" style="display:none;">
-                <div class="banner loading" id="bannerInner">
-                    <i class='bx bx-loader-alt bx-spin'></i>
-                    <span>Đang phân tích số liệu chênh lệch...</span>
-                </div>
-            </div>
-
-            <!-- Search / Filter Custom Toolbar -->
-            <div class="toolbar-custom">
-                <div class="search-container">
-                    <i class='bx bx-search'></i>
-                    <input type="text" class="search-input-custom" id="searchInput" placeholder="Tìm theo SKU hoặc tên sản phẩm..." disabled>
-                </div>
-                <select class="filter-select-custom" id="gapFilter" disabled>
-                    <option value="all">Tất cả (Khớp & Lệch)</option>
-                    <option value="diff">Chỉ hiển thị lệch (Missing/Surplus)</option>
-                    <option value="missing">Chỉ hiển thị Thiếu</option>
-                    <option value="surplus">Chỉ hiển thị Dư</option>
-                    <option value="ok">Chỉ hiển thị Khớp</option>
-                </select>
-                <div class="badge-count" id="resultBadge">Sẵn sàng</div>
-            </div>
-
-            <!-- Highly Polished Main Table -->
-            <div class="table-custom-wrap">
-                <div style="overflow-x: auto; max-height: 60vh;">
-                    <table class="table-custom" id="dataTable">
-                        <thead>
-                            <tr>
-                                <th style="width: 50px; text-align: center;">#</th>
-                                <th style="width: 70px; text-align: center;"></th>
-                                <th data-col="name" id="thName">SẢN PHẨM / SKU <i class='bx bx-sort-alt-2'></i></th>
-                                <th data-col="sys" id="thSys">CẦN KIỂM <i class='bx bx-sort-alt-2'></i></th>
-                                <th data-col="act" id="thAct">ĐÃ KIỂM <i class='bx bx-sort-alt-2'></i></th>
-                                <th data-col="gap" id="thGap">CHƯA KIỂM <i class='bx bx-sort-alt-2'></i></th>
-                                <th style="text-align: center; width: 100px;">THAO TÁC</th>
-                            </tr>
-                        </thead>
-                        <tbody id="tableBody">
-                            <tr>
-                                <td colspan="7" style="padding: 100px; text-align: center; color: #64748b;">
-                                    Đang tải và tính toán...
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
+                <!-- Search / Filter Custom Toolbar -->
+                <div class="toolbar-custom">
+                    <div class="search-container">
+                        <i class='bx bx-search'></i>
+                        <input type="text" class="search-input-custom" id="searchInput" placeholder="Tìm theo SKU, tên sản phẩm..." disabled>
+                    </div>
+                    <select class="filter-select-custom" id="gapFilter" disabled>
+                        <option value="all">Tất cả (Khớp &amp; Lệch)</option>
+                        <option value="diff">Chỉ hiển thị lệch (Missing/Surplus)</option>
+                        <option value="missing">Chỉ hiển thị Thiếu</option>
+                        <option value="surplus">Chỉ hiển thị Dư</option>
+                        <option value="ok">Chỉ hiển thị Khớp</option>
+                    </select>
+                    <div class="badge-count" id="resultBadge">Sẵn sàng</div>
                 </div>
 
-                <div class="pagination-container" id="paginationWrap" style="display:none;">
-                    <div class="pagination-info" id="pageInfo"></div>
-                    <div class="pagination-buttons" id="pageBtns"></div>
+                <!-- Main Table -->
+                <div class="table-custom-wrap">
+                    <div style="overflow-x: auto; max-height: 60vh;">
+                        <table class="table-custom" id="dataTable">
+                            <thead>
+                                <tr>
+                                    <th style="width: 52px; text-align: center;">#</th>
+                                    <th style="width: 68px; text-align: center;"></th>
+                                    <th data-col="name" id="thName">SẢN PHẨM / SKU <i class='bx bx-sort-alt-2'></i></th>
+                                    <th data-col="sys" id="thSys">CẦN KIỂM <i class='bx bx-sort-alt-2'></i></th>
+                                    <th data-col="act" id="thAct">ĐÃ KIỂM <i class='bx bx-sort-alt-2'></i></th>
+                                    <th data-col="gap" id="thGap">CHƯA KIỂM <i class='bx bx-sort-alt-2'></i></th>
+                                    <th style="text-align: center; width: 100px;">THAO TÁC</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tableBody">
+                                <tr>
+                                    <td colspan="7" class="empty-state">Đang tải và tính toán...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="pagination-container" id="paginationWrap" style="display:none;">
+                        <div class="pagination-info" id="pageInfo"></div>
+                        <div class="pagination-buttons" id="pageBtns"></div>
+                    </div>
                 </div>
             </div>
         </main>
@@ -916,13 +1112,39 @@
     <div class="modal-overlay" id="catModalOverlay">
         <div class="modal-box" id="catModalBox" style="max-width: 900px;">
             <button class="modal-close" id="catModalCloseBtn"><i class='bx bx-x'></i></button>
-            <div class="modal-header" style="flex-direction: column; align-items: stretch; padding-bottom: 24px;" id="catModalHeader"></div>
-            <div class="modal-body" id="catModalBody" style="padding: 0;"></div>
+            <div class="modal-header" style="flex-direction: column; align-items: stretch; padding-bottom: 20px;" id="catModalHeader"></div>
+            <div class="modal-body" id="catModalBody" style="padding: 0 24px 24px;"></div>
         </div>
     </div>
 
     <script src="data/assets/js/page-nav.js"></script>
     <script src="data/assets/js/script-missing.js"></script>
-    <script>document.addEventListener('DOMContentLoaded',()=>{try{if(typeof lucide!=='undefined')lucide.createIcons()}catch(e){}});</script>
+    <script src="data/assets/js/xmas.js"></script>
+    <script>
+        (function() {
+            const THEME_KEY = 'wms_missing_theme';
+            function applyMissingTheme(isDark) {
+                document.documentElement.classList.toggle('dark-theme', isDark);
+                document.documentElement.classList.toggle('light', !isDark);
+                const btn = document.getElementById('themeToggle');
+                if (btn) btn.innerHTML = isDark ? "<i class='bx bx-sun'></i>" : "<i class='bx bx-moon'></i>";
+            }
+            const saved = localStorage.getItem(THEME_KEY) === 'dark';
+            applyMissingTheme(saved);
+
+            document.addEventListener('DOMContentLoaded', () => {
+                try { if (typeof lucide !== 'undefined') lucide.createIcons(); } catch (e) {}
+                const btn = document.getElementById('themeToggle');
+                if (btn) {
+                    btn.addEventListener('click', () => {
+                        const nextDark = !document.documentElement.classList.contains('dark-theme');
+                        localStorage.setItem(THEME_KEY, nextDark ? 'dark' : 'light');
+                        applyMissingTheme(nextDark);
+                    });
+                }
+            });
+        })();
+    </script>
 </body>
+
 </html>

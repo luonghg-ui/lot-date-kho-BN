@@ -109,6 +109,8 @@ function fetchData() {
     setControls(false);
     refreshBtn.classList.add('spinning');
     refreshBtn.disabled = true;
+    const syncEl = document.getElementById('syncStatusText');
+    if (syncEl) syncEl.textContent = 'Đang đồng bộ...';
     showBanner('loading', 'Đang đồng bộ và tính toán độ lệch...');
 
     // Clear old scripts
@@ -357,6 +359,8 @@ function processData(json) {
         updateStats();
         applyFilter();
         setControls(true);
+        const syncEl = document.getElementById('syncStatusText');
+        if (syncEl) syncEl.textContent = 'Cập nhật tự động';
         showBanner('success', `✅ Đã phân tích ${allData.length} mã SKU.`);
         setTimeout(hideBanner, 3000);
 
@@ -439,7 +443,7 @@ function renderPage() {
     
     tableBody.innerHTML = slice.length ? slice.map((item, i) => {
         const _sku = getSKU(item) || '';
-        const img = getImg(item) || 'https://placehold.co/48x48/1e293b/4f46e5?text=?';
+        const img = getImg(item) || 'https://placehold.co/48x48/f5f3ff/7c3aed?text=?';
         const isOk = item._gap === 0;
         const isMissing = item._gap < 0; // Thiếu
         const badgeClass = isOk ? 'ok' : (isMissing ? 'missing' : 'surplus');
@@ -448,13 +452,12 @@ function renderPage() {
         const btnClass = isSynced ? 'btn-action-cloud synced' : 'btn-action-cloud';
         const btnIcon  = isSynced ? 'bx-check' : 'bx-cloud-upload';
 
-        // Styling for Đã Kiểm count (highlight positive check counts in elegant blue/cyan text)
-        const actStyle = item._act > 0 ? 'color: #60a5fa; font-weight: 700;' : 'color: #475569;';
+        const actClass = item._act > 0 ? 'td-act td-act-pos' : 'td-act td-act-zero';
 
         return `<tr data-idx="${start + i}" style="--i: ${i}">
-            <td style="text-align:center; opacity:0.5; font-weight:600;">${start + i + 1}</td>
+            <td class="td-idx" style="text-align:center;">${start + i + 1}</td>
             <td style="text-align:center;">
-                <img class="product-thumb" src="${img}" onerror="this.src='https://placehold.co/48x48/1e293b/4f46e5?text=?'">
+                <img class="product-thumb" src="${img}" onerror="this.src='https://placehold.co/48x48/f5f3ff/7c3aed?text=?'">
             </td>
             <td>
                 <div class="product-name-info">
@@ -462,18 +465,18 @@ function renderPage() {
                     <span class="product-sku">${highlight(_sku, searchInput.value)}</span>
                 </div>
             </td>
-            <td style="font-weight:600; color:#e2e8f0;" title="Cần kiểm (Số lượng mất)">${item._sys}</td>
-            <td style="${actStyle}" title="Đã kiểm (Số lượng đã out)">${item._act}</td>
+            <td class="td-sys" title="Cần kiểm (Số lượng mất)">${item._sys}</td>
+            <td class="${actClass}" title="Đã kiểm (Số lượng đã out)">${item._act}</td>
             <td>
                 <span class="badge-gap-capsule ${badgeClass}" title="Chưa kiểm (Số lượng còn lại)">${item._gap}</span>
             </td>
-            <td style="text-align:center; display: flex; justify-content: center; align-items: center; border-bottom: none; height: 72px;">
+            <td class="td-action-cell">
                 <button onclick="event.stopPropagation(); syncSingleItemToSheet('${_sku.replace(/'/g, "\\'")}', this)" class="${btnClass}" ${isSynced ? 'disabled' : ''} title="Đẩy dữ liệu lên Google Sheet OUT">
                     <i class='bx ${btnIcon}'></i>
                 </button>
             </td>
         </tr>`;
-    }).join('') : '<tr><td colspan="7" class="empty-state" style="padding:100px; text-align:center; color:#64748b;">Không tìm thấy mã nào thoả mãn.</td></tr>';
+    }).join('') : '<tr><td colspan="7" class="empty-state">Không tìm thấy mã nào thoả mãn.</td></tr>';
 
     tableBody.querySelectorAll('tr[data-idx]').forEach(tr => tr.onclick = () => openModal(parseInt(tr.dataset.idx)));
     
@@ -542,7 +545,7 @@ function openModal(idx) {
     const item = filtered[idx];
     if (!item) return;
 
-    const img = getImg(item) || 'https://placehold.co/72x72/1e293b/4f46e5?text=?';
+    const img = getImg(item) || 'https://placehold.co/72x72/f5f3ff/7c3aed?text=?';
 
     const isOk = item._gap === 0;
     const isMissing = item._gap < 0; 
@@ -922,10 +925,10 @@ window.openCatModal = function(type) {
         <div style="position:relative; width:100%; display:flex; justify-content:center; align-items:center; flex-direction:column; gap:16px; margin-bottom: 8px;">
             ${iconHTML.replace('style="margin:0;"', 'style="margin:0; width:64px; height:64px; font-size:32px;"')}
             <div style="text-align:center;">
-                <div style="font-family:var(--font-display); font-size:1.4rem; font-weight:800; color:#fff; text-transform:uppercase; letter-spacing:0.02em;">${title}</div>
-                <div style="display:inline-flex; align-items:center; gap:16px; margin-top:12px; background:rgba(0,0,0,0.2); border:1px solid rgba(255,255,255,0.05); border-radius:100px; padding:6px 20px; box-shadow: inset 0 2px 5px rgba(0,0,0,0.2);">
-                    <span style="font-size:0.85rem; color:var(--text-muted); font-weight:600; text-transform:uppercase; letter-spacing:0.05em;">Số tiền còn lại</span>
-                    <strong style="font-size:1.15rem; color:#fff; font-family:var(--font-display); text-shadow: 0 2px 10px rgba(255,255,255,0.2);">${formatN(moneySum)} đ</strong>
+                <div class="cat-modal-title">${title}</div>
+                <div class="cat-modal-money-pill">
+                    <span class="cat-modal-money-lbl">Số tiền còn lại</span>
+                    <strong class="cat-modal-money-val">${formatN(moneySum)} đ</strong>
                 </div>
             </div>
             <div class="modal-header-actions" style="margin-top: 4px; display: flex; justify-content: center; width: 100%;">
@@ -972,7 +975,7 @@ window.openCatModal = function(type) {
     }
 
     catModalBody.innerHTML = `
-        <div class="table-wrap" style="background: rgba(15,23,42,0.4); border: 1px solid rgba(255,255,255,0.05); box-shadow: inset 0 2px 10px rgba(0,0,0,0.2); margin-top: 5px;">
+        <div class="table-wrap cat-modal-table-wrap">
             <div class="table-scroll" style="max-height: 55vh;">
                 <table>
                     <thead>
